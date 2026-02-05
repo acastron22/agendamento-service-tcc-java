@@ -100,7 +100,7 @@ Insomnia
 curl
 ```
 
-# 📦 Estrutura de pacotes (resumo)
+# 📦 Estrutura de pacotes
 
 ```
 controller → endpoints REST
